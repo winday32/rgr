@@ -1,0 +1,3 @@
+/home/koynov/rgz/build/CMakeFiles/ciphers.dir
+/home/koynov/rgz/build/CMakeFiles/edit_cache.dir
+/home/koynov/rgz/build/CMakeFiles/rebuild_cache.dir
